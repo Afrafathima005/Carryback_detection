@@ -1,0 +1,12 @@
+# YOLO dataset configuration for carry-back instance segmentation
+# Paths are relative to this file's directory (project root)
+
+path: .
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names:
+  - CarryBack
+  - CarryBack-Detection

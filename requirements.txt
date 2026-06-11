@@ -1,0 +1,16 @@
+# YOLOv11 carry-back segmentation — Python dependencies
+# Install: pip install -r requirements.txt
+
+ultralytics>=8.3.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+pillow>=10.0.0
+matplotlib>=3.7.0
+pyyaml>=6.0
+torch>=2.0.0
+torchvision>=0.15.0
+gradio>=4.0.0
+streamlit>=1.35.0
+open3d>=0.18.0
+plotly>=5.22.0
+transformers>=4.41.0
